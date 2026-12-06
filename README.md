@@ -26,6 +26,14 @@ npm test
 Los tests verifican alta de usuario y rechazo de email duplicado, aislando el servicio para no depender de MongoDB.
 
 ## Docker
+## Imagen Docker en Docker Hub
+
+Imagen publicada:
+https://hub.docker.com/repository/docker/betmarquez133/backend-entrega-final/general
+
+Para descargarla:
+
+docker pull betmarquez133/backend-entrega-final:latest
 ```bash
 docker compose up --build
 ```
